@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "description": "Meta Agents Research Environments is a comprehensive platform designed to evaluate AI agents in dynamic, realistic scenarios. Unlike static benchmarks, this platform introduces evolving environments where agents must adapt their strategies as new information becomes available, mirroring real-world challenges.",
+    "nameWithOwner": "facebookresearch/meta-agents-research-environments",
+    "stargazerCount": 479,
+    "updatedAt": "2026-04-22T10:03:53Z",
+    "url": "https://github.com/facebookresearch/meta-agents-research-environments"
+  },
+  "issues": [
+    {
+      "number": 58,
+      "title": "[API BUG] In gaia2-cli, runner `/status` polls can't reach the adapter on local Podman on macOS, verdict is lost",
+      "url": "https://github.com/facebookresearch/meta-agents-research-environments/issues/58"
+    },
+    {
+      "number": 33,
+      "title": "Dependencies prevent usage of library",
+      "url": "https://github.com/facebookresearch/meta-agents-research-environments/issues/33"
+    },
+    {
+      "number": 32,
+      "title": "Question : How much time does the --config mini take with local vllm?",
+      "url": "https://github.com/facebookresearch/meta-agents-research-environments/issues/32"
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 57,
+      "title": "Bump python-dotenv from 1.0.1 to 1.2.2 in /gaia2-cli/cli",
+      "url": "https://github.com/facebookresearch/meta-agents-research-environments/pull/57"
+    },
+    {
+      "number": 56,
+      "title": "Bump python-dotenv from 1.0.1 to 1.2.2",
+      "url": "https://github.com/facebookresearch/meta-agents-research-environments/pull/56"
+    },
+    {
+      "number": 54,
+      "title": "Bump pypdf from 6.0.0 to 6.10.2",
+      "url": "https://github.com/facebookresearch/meta-agents-research-environments/pull/54"
+    }
+  ]
+}
